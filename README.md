@@ -35,6 +35,13 @@ Me apasiona combinar la programación y el diseño para crear aplicaciones web f
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-555555?style=for-the-badge&logo=figma&logoColor=white)
 
+### Diseño gráfico y edición audiovisual
+
+![Adobe Photoshop](https://img.shields.io/badge/Adobe%20Photoshop-001E36?style=for-the-badge&logo=adobephotoshop&logoColor=31A8FF)
+![Adobe Illustrator](https://img.shields.io/badge/Adobe%20Illustrator-330000?style=for-the-badge&logo=adobeillustrator&logoColor=FF9A00)
+![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-00005B?style=for-the-badge&logo=adobepremierepro&logoColor=9999FF)
+![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-00005B?style=for-the-badge&logo=adobeaftereffects&logoColor=9999FF)
+
 ## Proyectos destacados
 
 - **Salvando Huellas** — Aplicación web para la gestión de una protectora de animales y sus procesos de adopción. *Python · Django · HTML · CSS*.
