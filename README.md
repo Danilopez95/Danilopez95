@@ -35,7 +35,7 @@ Me apasiona combinar la programación y el diseño para crear aplicaciones web f
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-555555?style=for-the-badge&logo=figma&logoColor=white)
 
-### Diseño gráfico y edición audiovisual
+**Diseño gráfico y edición audiovisual**
 
 ![Adobe Photoshop](https://img.shields.io/badge/Adobe%20Photoshop-001E36?style=for-the-badge&logo=adobephotoshop&logoColor=31A8FF)
 ![Adobe Illustrator](https://img.shields.io/badge/Adobe%20Illustrator-330000?style=for-the-badge&logo=adobeillustrator&logoColor=FF9A00)
