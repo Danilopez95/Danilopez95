@@ -48,6 +48,7 @@ Me apasiona combinar la programación y el diseño para crear aplicaciones web f
 ## Proyectos destacados
 
 - **Salvando Huellas** — Aplicación web para la gestión de una protectora de animales y sus procesos de adopción. *Python · Django · HTML · CSS*.
+ https://github.com/Alberto21-21/ProyectoProtectora
 - **LifeOS** — Aplicación web de productividad y organización personal para gestionar tareas y eventos. *JavaScript · HTML · CSS*.
 - **SportsPulse** — Proyecto de diseño de identidad visual y desarrollo de interfaz web orientado al ámbito deportivo. *UI/UX · HTML · CSS*.
 
